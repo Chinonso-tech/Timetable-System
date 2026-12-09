@@ -1,0 +1,460 @@
+Day,Venue,Level,TimeSlot,CourseCode,CourseName,Groups,Lecturer
+Monday,GEDS,100 Level,11-11:50,GST111,Communication in English,CS-All Group,Idowu Paula
+Monday,GEDS,100 Level,2-2:50,BU-GST105,Use of Library & ICT,CS - All Groups,"Evans-Otuza, Chidiebere"
+Monday,GEDS,100 Level,4-4:50,GST111,Communication in English,SE-All Group,Chiemeka Lucy
+Monday,GEDS,200 Level,7-7:50,BU-GST215,Adventist Heritage,SE - Grp C & D,"Ajila, Joseph Oluwaseun"
+Monday,GEDS,200 Level,10-10:50,BU-GST215,Adventist Heritage,SE - Grp A & B,Idowu Modupe
+Monday,GEDS,200 Level,11-11:50,BU-GST215,Adventist Heritage,CS - Grp A & B,Ikhane Harriet
+Monday,GEDS,200 Level,4-4:50,ENT211,Entrepreneurship & Innovation,CYB - All Groups,"Odii, Mercy"
+Monday,GEDS,200 Level,10-10:50,BU-GST215,Adventist Heritage,IT - All Groups,Anonaba Kingsley
+Monday,GEDS,200 Level,4-4:50,ENT211,Entrepreneurship & Innovation,IS,"Odii, Mercy"
+Monday,GEDS,300 Level,7-7:50,BU-GST317,Fundamentals of Christian Faith,SE - Grp C & D,"Kalu, Daniel"
+Monday,GEDS,300 Level,10-10:50,BU-GST317,Fund of Christian Faith,CS - Grp C & D,"Chintuwa, Sydney"
+Monday,GEDS,300 Level,11-11:50,BU-GST317,Fundamentals of Christian Faith,IT - Grp A,"Oyinloye, Muyiwa"
+Monday,BUCODEL Lab1,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,BUCODEL Lab1,200 Level,10-10:50,COS201,Computer Programming I,CS-Grp A & 300 DE,AYANKOYA Folashade
+Monday,BUCODEL Lab1,300 Level,7-7:50,BU-CSC307,Linux Systems Admin,SE-Grp A & B,ADEBANJO Adedoyin
+Monday,BUCODEL Lab1,300 Level,11-11:50,ITGY307/BU-CSC307,Linux System Admin,CS-GrpA & B,IDEPEFO Felix
+Monday,BUCODEL Lab1,300 Level,2-2:50,ITGY307/BU-CSC307,Linux System Admin,CS-GrpC & D,IDEPEFO Felix
+Monday,BUCODEL Lab1,400 Level,4-4:50,SEN401,Software Configuration,SE-Grp A,ADEOTI Babajide
+Monday,BUCODEL Lab2,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,BUCODEL Lab2,200 Level,4-4:50,COS201,Computer Programming I,SE-Grp A,ADEGBOLA Adesoji
+Monday,BUCODEL Lab2,300 Level,10-10:50,BU-SEN313,Mobile Application Design,SE-Grp D & E,ADEGBOLA Adesoji
+Monday,BUCODEL Lab2,300 Level,12-12:50,BU-CSC307,Linux Systems Admin,SE-Grp A & B,ADEBANJO Adedoyin
+Monday,BUCODEL Lab2,300 Level,2-2:50,BU-SEN313,Mobile Application Design,SE-GrpD & E,ADEGBOLA Adesoji
+Monday,BUCODEL Lab2,400 Level,7-7:50,BU-SEN407,Software Measurement and Metrics,SE-Grp B,ADEGBOLA Adesoji
+Monday,BUCODEL Room 1,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,BUCODEL Room 1,300 Level,10-10:50,BU-SEN313,Mobile Application Design,SE-GrpA & B,MENSAH Yaw
+Monday,BUCODEL Room 1,400 Level,2-2:50,COS409,Research Methodology,CS-Grp B,AJAYI Olubukola
+Monday,BUCODEL Room 2,100 Level,9-9:50,COS101,Intro. to Computing Science,"MBBS, Anatomy & Biochemistry",FAKANLE TOLU
+Monday,BUCODEL Room 2,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,BUCODEL Room 2,200 Level,4-4:50,COS201,Computer Programming I,CS-Grp B,IDEPEFO Felix
+Monday,BUCODEL Room 2,300 Level,7-7:50,CSC301,Data Structures,CS-GrpA & B,UDOSEN Alfred
+Monday,BUCODEL Room 2,400 Level,11-11:50,BU-SEN411,Open Source System Dev,SE-Grp B,EWEOYA Ibukun
+Monday,BUCODEL Room 2,400 Level,2-2:50,BU-SEN-417,HCI & Emerging Tech.,CS-Grp A,AKANDE Oyebola
+Monday,BUCODEL Room 3,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,BUCODEL Room 3,400 Level,9-9:50,INS401,Project Management,SE-Grp A,AJAYI Wumi
+Monday,BUCODEL Room 3,400 Level,11-11:50,BU-SEN411,Open Source System Dev,SE-Grp A,FABIYI Oluwatosin
+Monday,BUCODEL Room 3,400 Level,2-2:50,COS409,Research Methodology,SE-Grp A,SANUSI Funmilayo
+Monday,BUCODEL Room 3,400 Level,4-4:50,INS401,Project Management,CS-Grp A,AWODELE Simon
+Monday,CIT,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,CIT,300 Level,2-2:50,ICT305,Data Comm Syst,CS-Grp B,ADEWUYI Joseph
+Monday,CIT,300 Level,3-3:50,ICT305,Data Comm Syst,CS- DE,ADEWUYI Joseph
+Monday,CIT,400 Level,9-9:50,BU-CSC403,Compiler Construction,CS-Grp A,AGBAJE
+Monday,CIT,400 Level,11-11:50,COS409,Research Methodology,CS-Grp A,KUYORO Folashade
+Monday,CyberSecurity Lab,100 Level,9-9:50,CYB109,CYB-Grp A,,Abdurahman (Sycom)
+Monday,CyberSecurity Lab,100 Level,11-11:50,CYB109,CYB-Grp B,,Abdurahman (Sycom)
+Monday,CyberSecurity Lab,200 Level,2-2:50,CYB213,CYB-Grp B,,Abdulrahman (Sycom)
+Monday,E102,100 Level,9-9:50,COS101,Intro. to Computing Science,SE-Grp A,ADEBANJO Olawunmi
+Monday,E102,100 Level,11-11:50,COS101,Intro. to Computing Science,SE-Grp B,ADEBANJO Olawunmi
+Monday,E102,100 Level,2-2:50,COS101,Intro. to Com Science,SE-Grp A,ADEBANJO Olawunmi
+Monday,E102,100 Level,3-3:50,COS101,Intro. to Com Science,SE-Grp B,ADEBANJO Olawunmi
+Monday,E102,100 Level,4-4:50,COS101/MAS103,Intro. to Computing Science,"Micro, Nutrition, Pub Admin",ADEKOLA Folayemi
+Monday,E102,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,E102,300 Level,8-8:50,`,,,
+Monday,E202,100 Level,9-9:50,COS101,Intro to Computing,CYB-Grp A,ADEDIRAN Oluwaseyi
+Monday,E202,100 Level,11-11:50,COS101,Intro to Computing,CYB- Grp B,ADEDIRAN Oluwaseyi
+Monday,E202,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,F104,100 Level,11-11:50,COS101,Intro. to Computing Science,Microbiology,ADEKOLA Folayemi/ADENIYI Tope
+Monday,F104,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,F204,100 Level,9-9:50,COS101,Intro to Computing,IT-Grp A,ADEDIRAN Oluwaseyi/OBEBE Ifeoluwa
+Monday,F204,100 Level,11-11:50,COS101,Intro to Computing,IT-Grp B,ADEDIRAN Oluwaseyi/OBEBE Ifeoluwa
+Monday,F204,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,New Horizon Rm1,100 Level,9-9:50,COS101,Intro to Computing Science,CS-Grp D,ADEWUYI Oluseyi
+Monday,New Horizon Rm1,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,New Horizon Rm1,300 Level,2-2:50,BU-SEN313,Mobile Application Design,SE-Grp C,AWONIYI Amos
+Monday,New Horizon Rm2,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,New Horizon Rm2,400 Level,10-10:50,BU-IFT415,Data & App Security,IT,AKWARONWU Bright
+Monday,New Horizon Rm2,400 Level,11-11:50,BU-IFT415,Data & App Security,IT,AKWARONWU Bright
+Monday,New Horizon Rm2,400 Level,2-2:50,COSC425,Computer Organization and Architecture,"CS,CT-CarryOver",ADEKOLA Folayemi
+Monday,New Horizon Rm3,100 Level,9-9:50,COS101,Intro to Computing Sciences,SE-Grp E,OKORIE Grace
+Monday,New Horizon Rm3,100 Level,2-2:50,COS101,Intro to Computing Sciences,SE-Grp D,OKORIE Grace
+Monday,New Horizon Rm3,300 Level,9-9:50,BIS/CHAPEL SEMINAR,,,
+Monday,New Horizon Rm4,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,New Horizon Rm4,200 Level,2-2:50,COS201,Computer Programming I,SE-Grp C,ADEBANJO Adedoyi
+Monday,New Horizon Rm4,200 Level,4-4:50,COS201,Computer Programming I,SE-Grp C,ADEBANJO Adedoyi
+Monday,New Horizon Rm4,300 Level,11-11:50,CSC309,Artificial Intelligent,CS-Grp C,ONAMADE Akintoye
+Monday,New Horizon Rm4,400 Level,9-9:50,ITGY400,Reverse Engineering,"Main, CIS CarryOver",ONAMADE Akintoye
+Monday,New Horizon Rm5,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,New Horizon Rm5,400 Level,9-9:50,BU-SEN417,HCI & Emerging Tech,CS-Grp B1,AWODELE Simeon
+Monday,New Horizon Rm5,400 Level,11-11:50,BU-SEN417,HCI & Emerging Tech,CS-Grp B2,AWODELE Simeon
+Monday,New Horizon Rm5,400 Level,2-2:50,ITGY303/BU-IFT417,Web Server Admin,IT,ADEDIRAN Oluwaseyi/OBEBE Ifeoluwa
+Monday,New Horizon Rm5,400 Level,4-4:50,ITGY303/BU-IFT417,Web Server Admin,IT,ADEDIRAN/OBEBE
+Monday,New Horizon (ICT Center) Rm1,100 Level,9-9:50,COS101,Inro to Comp Sciences,CS-Grp A,AKANDE Oyebola
+Monday,New Horizon (ICT Center) Rm1,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,New Horizon (ICT Center) Rm1,200 Level,11-11:50,COS101,Inro to Computing Sciences,"SE, CS-200 Level DE & IS",AKANDE Oyebola
+Monday,New Horizon (ICT Center) Rm1,200 Level,2-2:50,COS201,Computer Programming I,CS-Grp A & 300Level DE,AYANKOYA Folashade
+Monday,New Horizon (ICT Center) Rm1,300 Level,4-4:50,IFT307,Ethics Issues/Prof Issue in IT,IT-Grp A,FALUYI Boluwatife
+Monday,New Horizon (ICT Center) Rm2,100 Level,4-4:50,COS101,Inro to Comp Sciences,CS-Grp A,AKANDE Oyebola
+Monday,New Horizon (ICT Center) Rm2,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,New Horizon (ICT Center) Rm2,300 Level,2-2:50,ITGY315/BU-IFT315,Pen. Testing & Ethical Hacking,IT-Grp A,OGU Emmanuel
+Monday,New Horizon (ICT Center) Rm2,400 Level,7-7:50,COS409,Research Methodology,IT-Grp C,AKWARONWU Bright
+Monday,New Horizon (ICT Center) Rm2,400 Level,9-9:50,COS409,Research Methodology,IT-Grp C,AKWARONWU Bright
+Monday,New Horizon (ICT Center) Rm3,200 Level,9-9:50,BIS /Chapel Seminar,,,
+Monday,New Horizon (ICT Center) Rm3,200 Level,2-2:50,IFT211/COSC215,Digital Logic Design,CS- Grp C,FATADE
+Monday,New Horizon (ICT Center) Rm3,300 Level,10-10:50,ITGY315/BU-IFT315,Pen. Testing & Ethical Hacking,IT-Grp B,OGU Emmanuel
+Monday,New Horizon (ICT Center) Rm3,400 Level,9-9:50,BU-CSC307,Linux System Admin,IT-Grp A,OGU Emmanuel
+Monday,A008,100 Level,7-7:50,STA111,CS - Grp B,,AYANLOWO AYANLOLA EMMANUEL
+Monday,A008,100 Level,10-10:50,STA111,CS - Grp A,,BAMISILE OLABODE OLUDARE
+Monday,A008,100 Level,2-2:50,PHY101,CYB,,ADENIYI EMMANUEL OLUWADAMILARE
+Monday,A008,100 Level,4-4:50,STA111,IT - Grp A,,AGUNBIADE SAMSON ADEMOLA.
+Monday,F010/F011,100 Level,7-7:50,PHY107,IS,,OLATUNJI OLUWASEYI DAMILOLA
+Monday,F010/F011,100 Level,8-8:50,PHY107,CS D,,ADENIYI EMMANUEL OLUWADAMILARE
+Monday,F010/F011,100 Level,11-11:50,PHY107,SE - Grp A,,ADENIYI EMMANUEL OLUWADAMILARE
+Monday,F010/F011,100 Level,4-4:50,PHY101,IS,,ADENIYI EMMANUEL OLUWADAMILARE
+Monday,E001,100 Level,8-8:50,PHY107,IT - Grp B,,SAMUEL OLUWAFEMI AKINTUNDE
+Monday,E001,100 Level,4-4:50,PHY107,CS - Grp C,,OLATUNJI OLUWASEYI DAMILOLA
+Monday,B006,100 Level,10-10:50,CS - Grp C,AYANLOWO AYANLOLA EMMANUEL,,AYANLOWO AYANLOLA EMMANUEL
+Monday,D004,100 Level,10-10:50,CHM107,IT,,ADARAMOLA FEYISARA
+Monday,SCLT,100 Level,10-10:50,TA 111/BU-MTH 113,"SE - Grp D, CYB & IS",,ALAMU-AWONIRAN
+Monday,SCLT,100 Level,12-12:50,STA111,SE - Grp D,,AYANLOWO AYANLOLA EMMANUEL
+Monday,Emerald,100 Level,11-11:50,HY101,SE - Grp E,,SEBE WISDOM OSAFOR
+Monday,B007,200 Level,4-4:50,MTH201,CS - Grp A,,ADIO ADESINA KAMORUDEEN
+Tuesday,GEDS,100 Level,11-11:50,BU-GST105,Use of Library & ICT,IT - All Groups,Amadi-Benedict Obinna
+Tuesday,GEDS,100 Level,2-2:50,GST111,Communication in English,CYB & IS-All Group,Idowu Paula
+Tuesday,GEDS,200 Level,10-10:50,BU-GST221,Intro to Agriculture,CYB & IS - All Groups,Iyabo Awoyinka
+Tuesday,GEDS,200 Level,4-4:50,BU-GST215,Adventist Heritage,IS,"Ntiwunka, Aloysius"
+Tuesday,GEDS,200 Level,10-10:50,BU-GST215,Adventist Heritage,CS - Grp C & D,Nuhu Bitrus
+Tuesday,GEDS,300 Level,10-10:50,BU-GST 317,Fun. of Christian Faith,SE - Grp A & B,"Ojieabu, Stanley"
+Tuesday,GEDS,300 Level,11-11:50,BU-GST317,Fundamentals of Christian Faith,CS - Grp A & B,"Ayeni, Emmanuel"
+Tuesday,GEDS,300 Level,2-2:50,BU-GST317,Fundamentals of Christian Faith,CS - Grp C & D,"Chintuwa, Sydney"
+Tuesday,GEDS,300 Level,4-4:50,BU-GST317,Fundamentals of Christian Faith,SE - Grp C & D,"Kalu, Daniel"
+Tuesday,GEDS,300 Level,10-10:50,BU-GST317,Fund. of Christian Faith,IT - Grp B,"Adeoti, Fatai"
+Tuesday,BUCODEL Lab1,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,BUCODEL Lab1,300 Level,7-7:50,BU-CSC307,Linux Systems Admin,SE-Grp E & DE,ADEBANJO Adedoyin
+Tuesday,BUCODEL Lab1,400 Level,9-9:50,BU-CSC411,Modelling and simulation,CS-Grp B (Lab),Onuiri
+Tuesday,BUCODEL Lab1,400 Level,11-11:50,BU-CSC411,Modelling and simulation,CS-Grp A (Lab),Onuiri
+Tuesday,BUCODEL Lab1,400 Level,2-2:50,COS409,Research Methodology,CS-Grp B,AJAYI Olubukola
+Tuesday,BUCODEL Lab1,400 Level,3-3:50,COS409,Research Methodology,CS-Grp B,AJAYI Olubukola
+Tuesday,BUCODEL Lab2,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,BUCODEL Lab2,400 Level,7-7:50,BU-SEN407,Software Measurement and Metrics,SE-Grp A,ADEGBOLA Adesoji
+Tuesday,BUCODEL Lab2,400 Level,9-9:50,BU-CSC411,Modelling and simulation,CS-Grp A (Theory),Onuiri
+Tuesday,BUCODEL Lab2,400 Level,11-11:50,BU-CSC411,Modelling and simulation,CS-Grp B (Theory),Onuiri
+Tuesday,BUCODEL Lab2,400 Level,2-2:50,CSC401,Algorithms & Complexity Analysis,SE-Grp B,ADEGBOLA Adesoji
+Tuesday,BUCODEL Lab2,400 Level,4-4:50,INS401,Project Management,SE-Grp B,IDOWU Emmanuella
+Tuesday,BUCODEL Room 1,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,BUCODEL Room 1,100 Level,11-11:50,COS101,Intro to Computing Sciences,Physio,ADEKOLA Folayemi
+Tuesday,BUCODEL Room 1,300 Level,9-9:50,BU-CSC-313,OOP Techniques & Lang,CS-GrpA & B,AKINWUNMI Damilare
+Tuesday,BUCODEL Room 1,300 Level,4-4:50,BU-CSC-313,OOP Techniques & Lang,CS-GrpC & D,AKINWUNMI Damilare
+Tuesday,BUCODEL Room 1,400 Level,7-7:50,COS409,Research Methodology,SE-Grp B,SANUSI Funmilayo
+Tuesday,BUCODEL Room 2,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,BUCODEL Room 2,300 Level,7-7:50,ICT305,Data Comm System & Network,CS-Grp B & Direct Entry,ADEWUYI Joseph
+Tuesday,BUCODEL Room 2,300 Level,9-9:50,BU-CSC-307,Linux Systems Admin,SE-Grp C & D,ADEBANJO Adedoyin
+Tuesday,BUCODEL Room 2,300 Level,10-10:50,BU-CSC-307,Linux Systems Admin,SE-Grp E & DE,ADEBANJO Adedoyin
+Tuesday,BUCODEL Room 2,300 Level,11-11:50,BU-CSC307,Linux Systems Admin,SE-Grp C & D,ADEBANJO Adedoyin
+Tuesday,BUCODEL Room 2,300 Level,2-2:50,BU-CSC333,Database System Design,CS-GrpA,IDEPEFO Felix
+Tuesday,BUCODEL Room 3,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,BUCODEL Room 3,200 Level,7-7:50,COS201,Computer Programming I,CS-Grp B,IDEPEFO Felix
+Tuesday,BUCODEL Room 3,200 Level,9-9:50,SEN201,Intro to Software Eng,SE-Grp C,ODIM Precious
+Tuesday,BUCODEL Room 3,300 Level,11-11:50,CSC309,Artificial Intelligence,SE-Grp A & B,ODIM Precious
+Tuesday,CIT,100 Level,7-7:50,COS101,Intro to Computing Sciences,MedLab,ADEKOLA Folayemi
+Tuesday,CIT,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,CIT,300 Level,11-11:50,BU-IFT324/ITGY323,Database Design & Programming,IT-Grp A & B,IZANG Aaron
+Tuesday,CIT,400 Level,2-2:50,BU-CSC-313,OOP Techniques & Lang.,CS-Grp A,EZE Monday
+Tuesday,CIT,400 Level,4-4:50,BU-CSC-313,OOP Techniques & Lang.,CS-Grp B,EZE Monday
+Tuesday,Cybersecurity Lab,100 Level,11-11:50,CYB109,CYB-Grp C,,Abdurahman (Sycom)
+Tuesday,Cybersecurity Lab,200 Level,8-8:50,CYB213,CYB-Grp A,,Abdulrahman (Sycom)
+Tuesday,E102,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,E102,200 Level,2-2:50,IFT211,Digital Logic Design,SE-Grp E,FABIYI Oluwatosin
+Tuesday,E102,200 Level,4-4:50,IFT211,Digital Logic Design,SE-Direct Entry,FABIYI Oluwatosin
+Tuesday,E102,300 Level,11-11:50,ITGY307,Linux,"CS, CIS, CT",IDEPEFO Felix
+Tuesday,E202,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,E202,400 Level,9-9:50,BU-IFT413/ITGY403,Data Analytics,IT-Grp A,IZANG Aaron
+Tuesday,E202,400 Level,2-2:50,BU-IFT413/ITGY403,Data Analytics,IT-Grp B & C,IZANG Aaron
+Tuesday,E202,400 Level,4-4:50,ITGY421,Special Topics in IT,carry over,IZANG Aaron
+Tuesday,F104,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,F104,200 Level,9-9:50,COS201,Computer Programming I,CS-Grp A,AYANKOYA Folashade
+Tuesday,F104,200 Level,11-11:50,COS201,Computer Programming I,CS-Grp A,AYANKOYA Folashade
+Tuesday,F104,200 Level,2-2:50,COS201,Computer Programming I,CYB,Nzenwata Jerry
+Tuesday,F104,200 Level,3-3:50,COS201,Computer Programming I,IT-Grp B,Nzenwata Jerry
+Tuesday,F104,200 Level,4-4:50,COS201,Computer Programming I,IT-Grp A,Nzenwata Jerry
+Tuesday,F204,100 Level,8-8:50,COS101,Intro to Computing,IT- Grp A,ADEDIRAN /OBEBE
+Tuesday,F204,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,F204,100 Level,10-10:50,COS101,Intro to Computing,IT- Grp B,ADEDIRAN /OBEBE
+Tuesday,F204,100 Level,2-2:50,COS101,Intro to Computing,SE-Grp E,OKORIE Grace
+Tuesday,F204,100 Level,3-3:50,COS101,Intro to Computing,SE-Grp D,OKORIE Grace
+Tuesday,New Horizon Rm1,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,New Horizon Rm1,100 Level,10-10:50,COS101,Intro to Computing Science,CS-Grp C,ADEWUYI Oluseyi
+Tuesday,New Horizon Rm1,200 Level,8-8:50,CYB203,"Cybercrime, Law & Countermeasures",IT-Grp B,ATASUYI Nathaniel
+Tuesday,New Horizon Rm2,100 Level,8-8:50,COS101,Intro to Computing,CYB- Grp C,ADEDIRAN Oluwaseyi
+Tuesday,New Horizon Rm2,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,New Horizon Rm2,300 Level,2-2:50,COS201,Computer Programminf I,SE- 300Level DE,MGBEAHURUIKE Emmanuel
+Tuesday,New Horizon Rm2,300 Level,4-4:50,COS201,Computer Programminf I,SE- 300Level DE,MGBEAHURUIKE E
+Tuesday,New Horizon Rm3,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,New Horizon Rm3,200 Level,2-2:50,IFT211/COSC215,Digital Logic Design,CS-Grp B,FATADE
+Tuesday,New Horizon Rm3,400 Level,4-4:50,BU-CSC307,Linux System Admin,IT-Grp C,ADELOWO Joshua
+Tuesday,New Horizon Rm4,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,New Horizon Rm4,200 Level,7-7:50,SEN201,Intro to Software Engineering,"CS-Grp D, DE",FAMODIMU Oluwasefunmi
+Tuesday,New Horizon Rm4,200 Level,9-9:50,CSC203,Discrete Structure,SE-Grp D,AYENI Kenneth
+Tuesday,New Horizon Rm4,200 Level,11-11:50,COS201,Intro to Software Engineering,CS-Grp C,FAMODIMU Oluwasefunmi
+Tuesday,New Horizon Rm4,200 Level,2-2:50,IFT211,Digital Logic Design,SE-Grp A,Daramola Jumoke
+Tuesday,New Horizon Rm4,200 Level,4-4:50,IFT211,Digital Logic Design,SE-Grp B,Daramola Jumoke
+Tuesday,New Horizon Rm5,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,New Horizon Rm5,200 Level,11-11:50,SEN201,Intro to Software Eng.,CY-Grp A,ADELOWO Joshua
+Tuesday,New Horizon Rm5,400 Level,8-8:50,BU-CSC307,Linux System Admin,IT-Grp C,ADELOWO Joshua
+Tuesday,New Horizon Rm5,400 Level,4-4:50,BU-CSC307,Linux System Admin,IT-Grp C,IDOWU Samuel
+Tuesday,New Horizon (ICT Center) Rm1,100 Level,7-7:50,COS101,Inro to Computing Sciences,CS-Grp B,AKANDE Oyebola
+Tuesday,New Horizon (ICT Center) Rm1,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,New Horizon (ICT Center) Rm1,200 Level,9-9:50,SEN201,Intro to Software Eng,CS-Grp B,AKANDE Oyebola
+Tuesday,New Horizon (ICT Center) Rm1,200 Level,11-11:50,SEN201,Intro to Software Eng,SE-Grp DE,OKORIE Grace
+Tuesday,New Horizon (ICT Center) Rm1,200 Level,2-2:50,SEN201,Intro to Software Eng,CS-Grp A,AKANDE Oyebola
+Tuesday,New Horizon (ICT Center) Rm1,300 Level,4-4:50,IFT307,Ethics Issues/Prof Issue in IT,IT-Grp B,FALUYI Boluwatife
+Tuesday,New Horizon (ICT Center) Rm2,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,New Horizon (ICT Center) Rm2,100 Level,3-3:50,COS101,Intro to Comput Science,CS-Grp C,ADEWUYI Oluseyi
+Tuesday,New Horizon (ICT Center) Rm2,100 Level,4-4:50,COS101,Intro to Compu Science,CS-Grp D,ADEWUYI Oluseyi
+Tuesday,New Horizon (ICT Center) Rm2,300 Level,2-2:50,ITGY315/BU-IFT315,Pen. Testing & Ethical,IT-Grp A,OGU Emmanuel
+Tuesday,New Horizon (ICT Center) Rm2,400 Level,11-11:50,BU-CSC307,Linux System Admin,IT-Grp C,IDOWU Samuel
+Tuesday,New Horizon (ICT Center) Rm3,100 Level,9-9:50,BIS /Chapel Seminar,,,
+Tuesday,New Horizon (ICT Center) Rm3,200 Level,2-2:50,SEN201,Intro to Software Eng.,CY-Grp B,ADELOWO Joshua
+Tuesday,New Horizon (ICT Center) Rm3,400 Level,7-7:50,COS409,Research Methodology,IT-Grp A,AJAO Oluwatosin
+Tuesday,New Horizon (ICT Center) Rm3,400 Level,9-9:50,COS409,Research Methodology,IT-Grp B,AJAO Oluwatosin
+Tuesday,New Horizon (ICT Center) Rm3,400 Level,4-4:50,COS409,Research Methodology,IT-Grp A,AJAO Oluwatosin
+Tuesday,New Horizon (ICT Center) Rm3,400 Level,5-5:50,COS409,Research Methodology,IT-Grp B,AJAO Oluwatosin
+Tuesday,A008,100 Level,7-7:50,PHY101,IT - Grp B,,SAMUEL OLUWAFEMI AKINTUNDE
+Tuesday,E001,100 Level,9-9:50,PHY107,IT - Grp A,,SAMUEL OLUWAFEMI AKINTUNDE
+Tuesday,E001,100 Level,5-5:50,PHY107,SE - Grp D,,OLATUNJI OLUWASEYI DAMILOLA
+Tuesday,B006,100 Level,7-7:50,STA111,SE - Grp A,,AGUNBIADE SAMSON ADEMOLA
+Tuesday,B006,100 Level,9-9:50,PHY101,CS - Grp A,,KEHINDE DANIEL OLUSEGUN
+Tuesday,B006,100 Level,4-4:50,PHY101,SE - Grp C,,CHARLES ITUNU ADENIKA
+Tuesday,B006,200 Level,11-11:50,MTH201,SE - Grp C,,KANU RICHMOND UCHENNA
+Tuesday,D004,100 Level,11-11:50,PHY101,SE - Grp D,,CHARLES ITUNU ADENIKA
+Tuesday,SCLT,100 Level,11-11:50,STA111,SE - Grp B,,AYANLOWO AYANLOLA EMMANUEL
+Tuesday,SCLT,100 Level,4-4:50,STA111,CS - Grp B,,AYANLOWO AYANLOLA EMMANUEL
+Tuesday,Emerald,100 Level,4-4:50,PHY101,IT - Grp A,,SAMUEL OLUWAFEMI AKINTUNDE
+Tuesday,B007,100 Level,2-2:50,MTH101,SE - Grp C,,ALAMU-AWONIRAN FUNMILOLA HANNAH
+Tuesday,B007,100 Level,4-4:50,STA111,IT - Grp B,,AGUNBIADE SAMSON ADEMOLA
+Tuesday,D007,100 Level,2-2:50,PHY101,SE - Grp B,,CHARLES ITUNU ADENIKA
+Tuesday,D104,100 Level,4-4:50,PHY101,CS - Grp C,,KEHINDE DANIEL OLUSEGUN
+Wednesday,GEDS,100 Level,7-7:50,BU-GST105,Use of Library & ICT,CYB & IS - All Groups,"Folorunsho-Ako, Adenike"
+Wednesday,GEDS,200 Level,7-7:50,ENT 211,Entrepreneurship & Innovation,CS - Grp C & D,"Ayeni, David"
+Wednesday,GEDS,200 Level,10-10:50,BU-GST215,Adventist Heritage,IT - All Groups,Anonaba Kingsley
+Wednesday,GEDS,200 Level,2-2:50,ENT211,Entrepreneurship & Innovation,SE - Grp A & B,"Ayeni, David"
+Wednesday,GEDS,200 Level,4-4:50,BU-GST221,Intro to Agriculture,SE - Grp C & D,"Nwokocha, Amarachi"
+Wednesday,GEDS,200 Level,7-7:50,ENT 211,Entrepreneurship & Innovation,CS - Grp A & B,"Esator, Goodluck"
+Wednesday,GEDS,200 Level,10-10:50,BU-GST221,Introd to Agriculture,CS - Grp C & D,Adeyinka Akintunde
+Wednesday,GEDS,200 Level,2-2:50,ENT211,Entrepreneurship & Innovation,SE - Grp C & D,Odili Mercy
+Wednesday,GEDS,200 Level,4-4:50,BU-GST221,Intro to Agriculture,IT - Grp A & B,Bolatito Shobo
+Wednesday,GEDS,200 Level,2-2:50,BU-GST215,Adventist Heritage,CYB - All Groups,"Ayeni, Emmanuel"
+Wednesday,GEDS,200 Level,2-2:50,BU-GST215,Adventist Heritage,IS,"Ntiwunka, Aloysius"
+Wednesday,GEDS,300 Level,10-10:50,BU-GST317,Fund of Christian Faith,CS - Grp A & B,"Ayeni, Emmanuel"
+Wednesday,BUCODEL Lab1,300 Level,9-9:50,CSC309,Artificial Intelligence,SE-Grp E,ADEBANJO Olawunmi
+Wednesday,BUCODEL Lab1,300 Level,11-11:50,CSC309,Artificial Intelligence,SE-Grp C & D,ADEBANJO Olawunmi
+Wednesday,BUCODEL Lab1,400 Level,7-7:50,BU-SEN417,Software Configuration,SE-Grp B,ADEOTI Babajide
+Wednesday,BUCODEL Lab1,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,BUCODEL Lab1,400 Level,3-3:50,SEN401,HCI & Emerging Tech,SE-Grp A,IDOWU Emmanuella
+Wednesday,BUCODEL Lab1,400 Level,5-5:50,BU-SEN417,HCI & Emerging Tech,SE-Grp A,ADEOTI Babajide
+Wednesday,BUCODEL Lab2,200 Level,7-7:50,COS201,Computer Programming I,SE-Grp A,ADEGBOLA Adesoji
+Wednesday,BUCODEL Lab2,300 Level,9-9:50,BU-CSC333,Database System Design,CS-Grp C & D,AKINWUNMI Damilare
+Wednesday,BUCODEL Lab2,300 Level,11-11:50,ICT305,Data Comm System & Network,CS-Grp A,ADEWUYI Joseph
+Wednesday,BUCODEL Lab2,300 Level,2-2:50,CSC301,Data Structure,SE-Grp A,MGBEAHURUIKE Emmanuel
+Wednesday,BUCODEL Lab2,300 Level,4-4:50,SEN302,OO Analysis & Design,SE-Grp A & B,MGBEAHURUIKE Emmanuel
+Wednesday,BUCODEL Lab2,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,BUCODEL Room 1,100 Level,4-4:50,COS101,Intro to Computing Science,Public Health,OSUNDINA Mayowa
+Wednesday,BUCODEL Room 1,300 Level,11-11:50,BU-SEN303,Intro. to Big Data Eng.,SE-Grp A & B,EWEOYA Ibukun
+Wednesday,BUCODEL Room 1,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,BUCODEL Room 2,100 Level,7-7:50,COS101,Intro toComputing Science,Nursing,MGBEAHURUIKE Emmanuel
+Wednesday,BUCODEL Room 2,100 Level,9-9:50,COS101,Intro to Computing Sc,Nursing,MGBEAHURUIKE E
+Wednesday,BUCODEL Room 2,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,BUCODEL Room 2,400 Level,10-10:50,BU-SEN417,HCI & Emerging Tech,CS-Grp B,AWODELE Simeon
+Wednesday,BUCODEL Room 2,400 Level,3-3:50,INS401,Project Management,CS-Grp B,AWODELE Simon
+Wednesday,BUCODEL Room 3,400 Level,7-7:50,COS401,Algorithms & Complexity Analysis,CS-Grp A,ADEWUYI Oluwaseyi
+Wednesday,BUCODEL Room 3,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,BUCODEL Room 3,400 Level,11-11:50,BU-CSC403,Compiler Construction,CS-Grp B,AADEKOLA Folayemi
+Wednesday,CIT,200 Level,11-11:50,IFT211/COSC215,Digital Logic Design,"CS- Grp A, D, & DE",FATADE Boye
+Wednesday,CIT,300 Level,8-8:50,BU-CSC333,Database System Des,SE-Grp A & B,AJAYI Wumi
+Wednesday,CIT,300 Level,9-9:50,BU-CSC333,Database System Design,SE-Grp A & B,AJAYI Wumi
+Wednesday,CIT,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,Cybbersecurity Lab,100 Level,9-9:50,CYB109,CYB-Grp A,,Abdulrahman (Sycom)
+Wednesday,Cybbersecurity Lab,100 Level,11-11:50,CYB109,CYB-Grp B,,Abdulrahman (Sycom)
+Wednesday,Cybbersecurity Lab,100 Level,2-2:50,CYB109,CYB-Grp C,,Abdulrahman (Sycom)
+Wednesday,E102,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,E102,400 Level,11-11:50,COSC401,Compiler Construction,"CS,CT-CarryOver",OSUNDINA Mayowa
+Wednesday,E102,400 Level,3-3:50,ITGY401,Web design and development,"CS, CIS, CT- CarryOver",OSUNDINA Mayowa
+Wednesday,E202,100 Level,9-9:50,COS101,Intro to Computing,CYB-Grp B,ADEDIRAN Oluwaseyi
+Wednesday,E202,100 Level,10-10:50,COS101,Intro to Computing,CYB-Grp C,ADEDIRAN Oluwaseyi
+Wednesday,E202,100 Level,12-12:50,COS101,Intro to Computing,CYB-Grp A,ADEDIRAN Oluwaseyi
+Wednesday,E202,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,E202,400 Level,2-2:50,ITGY421,Special Topics in IT,carry over,IZANG Aaron
+Wednesday,F104,300 Level,3-3:50,COSC303,Operating System II,CS-Carry Over,AJAYI Bukola
+Wednesday,F104,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,F204,200 Level,10-10:50,COS201,Computer Programming I,IS,UDOSEN Alfred
+Wednesday,F204,200 Level,11-11:50,COS201,Computer Programming I,CS-Grp C,UDOSEN Alfred
+Wednesday,F204,200 Level,12-12:50,COS201,Computer Programming I,CS-Grp D,UDOSEN Alfred
+Wednesday,F204,200 Level,3-3:50,COS201,Computer Programming I,Basic Science,UDOSEN Alfred
+Wednesday,F204,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,New Horizon Rm1,200 Level,10-10:50,BU_CSC213,Operation Research IS,,AMUSA Afolarin
+Wednesday,New Horizon Rm1,200 Level,12-12:50,BU_CSC213,Operation Research IS,,AMUSA Afolarin
+Wednesday,New Horizon Rm1,300 Level,4-4:50,BU-SEN313,Mobile Application,SE-Grp C,AWONIYI Amos
+Wednesday,New Horizon Rm1,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,New Horizon Rm2,100 Level,11-11:50,COS101/COSC11,Intro to Comp Sc,SE-Carry Ovry,ADENIYI Joseph
+Wednesday,New Horizon Rm2,200 Level,8-8:50,COS201,Computer Programming I,SE-Grp E,ADENIYI Joseph
+Wednesday,New Horizon Rm2,200 Level,9-9:50,COS201,Computer Programming I,SE-Grp E,ADENIYI Joseph
+Wednesday,New Horizon Rm2,200 Level,10-10:50,COS201,Computer Programming I,SE-Grp B,MGBEAHURUIKE E
+Wednesday,New Horizon Rm2,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,New Horizon Rm2,400 Level,4-4:50,ELTC405,Advanced Digital Electronics,CT-CarryOver,SOMEFUN Olawale
+Wednesday,New Horizon Rm3,200 Level,7-7:50,CYB203,"Cybercrime, Law & Countermeasures",IT-Grp B,ATASUYI Nathaniel
+Wednesday,New Horizon Rm3,200 Level,2-2:50,SENG203,,,
+Wednesday,New Horizon Rm3,200 Level,4-4:50,COS201,Computer Programming I,CYB,Nzenwata Jerry
+Wednesday,New Horizon Rm3,300 Level,9-9:50,ITGY315/BU-IFT315,Pen. Testing & Ethical,IT-Grp B,OGU Emmanuel
+Wednesday,New Horizon Rm3,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,New Horizon Rm3,400 Level,11-11:50,COSC415,Electronic Commerce,CIS-CarryOver,FAMODIMU Sefunmi
+Wednesday,New Horizon Rm4,100 Level,11-11:50,COS101/AMS103,Intro to Computing Science,"Basic Science, Finance & IRM",SOMEFUN Olawale
+Wednesday,New Horizon Rm4,200 Level,9-9:50,SEn201,Intro to Software Engineering SE-Grp A,,AWONIYI Amos
+Wednesday,New Horizon Rm4,300 Level,2-2:50,CSC309,Artificial Intelligence,IT-Grp A,ATANSUYI Nathaniel
+Wednesday,New Horizon Rm4,300 Level,4-4:50,CSC309,Artificial Intelligence,IT-Grp B,ATANSUYI Nathaniel
+Wednesday,New Horizon Rm4,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,New Horizon Rm5,200 Level,9-9:50,SEN201,Intro to Software Eng,SE-Grp D,OKORIE Grace
+Wednesday,New Horizon Rm5,200 Level,11-11:50,SEN201,Intro to Software Eng,SE-Grp E,OKORIE Grace
+Wednesday,New Horizon Rm5,400 Level,7-7:50,INS401,Project Management,IT-Grp A,AKWARONWU Bright
+Wednesday,New Horizon Rm5,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,New Horizon Rm5,400 Level,3-3:50,ITGY413,Database Administration,IT,ADEDIRAN Oluwaseyi
+Wednesday,New Horizon (ICT Center) Rm1,200 Level,11-11:50,COS201,Computer Programming I,IT-Grp A & B,Nzenwata Jerry
+Wednesday,New Horizon (ICT Center) Rm1,200 Level,5-5:50,COS101,Intro to Computing,SE- Direct Entry,ADENIYI Joseph
+Wednesday,New Horizon (ICT Center) Rm1,300 Level,3-3:50,BU-SEN303,Intro. to Big Data Eng.,SE-Grp C,EWEOYA Ibukun
+Wednesday,New Horizon (ICT Center) Rm1,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,New Horizon (ICT Center) Rm2,300 Level,7-7:50,IFT301,Web App Development,IT-Grp A,IDOWU Samuel
+Wednesday,New Horizon (ICT Center) Rm2,300 Level,2-2:50,IFT301,Web App Development,IT-Grp B,IDOWU Samuel
+Wednesday,New Horizon (ICT Center) Rm2,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,New Horizon (ICT Center) Rm2,400 Level,10-10:50,BU-IFT405,Enterprise Architecture,IT-Grp B,AJAO Oluwatosin
+Wednesday,New Horizon (ICT Center) Rm2,400 Level,11-11:50,BU-IFT405,Enterprise Architecture,IT-Grp B,AJAO Oluwatosin
+Wednesday,New Horizon (ICT Center) Rm2,400 Level,12-12:50,BU-IFT405,Enterprise Architecture,IT-Grp A,AJAO Oluwatosin
+Wednesday,New Horizon (ICT Center) Rm2,400 Level,4-4:50,INS401,Project Management,IT-Grp C,AKWARONWU Bright
+Wednesday,New Horizon (ICT Center) Rm3,300 Level,3-3:50,BU-CSCC333,Database System Design,CS-GrpB,OLADIPO Sunday
+Wednesday,New Horizon (ICT Center) Rm3,300 Level,5-5:50,BU-CSCC333,Database System,CS-GrpB,OLADIPO Sunday
+Wednesday,New Horizon (ICT Center) Rm3,400 Level,9-9:50,BIS /Chapel Seminar,,,
+Wednesday,New Horizon (ICT Center) Rm3,400 Level,10-10:50,BU-CSC307,Linux System Admin,IT-Grp A,OGU Emmanuel
+Wednesday,A008,100 Level,3-3:50,STA111,CS - Grp D,,UKA UCHENNA AWUCHA
+Wednesday,A008,100 Level,4-4:50,STA111,SE - Grp C,,KAYODE SUNDAY JACOB
+Wednesday,F010/F011,100 Level,4-4:50,PHY107,SE - Grp B,,CHARLES ITUNU ADENIKA
+Wednesday,E001,100 Level,9-9:50,PHY107,SE - Grp D,,CHARLES ITUNU ADENIKA
+Wednesday,B006,100 Level,9-9:50,MTH101,SE - Grp B,,UKA UCHENNA AWUCHA
+Wednesday,B006,100 Level,4-4:50,STA111,SE - Grp A,,AGUNBIADE SAMSON ADEMOLA
+Wednesday,B006,200 Level,11-11:50,MTH201,SE - Grp A,,AGUNBIADE SAMSON ADEMOLA
+Wednesday,D004,100 Level,11-11:50,PHY101,SE - Grp A,,CHARLES ITUNU ADENIKA
+Wednesday,SCLT,100 Level,9-9:50,MTH101,IT,,BAMISILE OLABODE OLUDARE
+Wednesday,SCLT,100 Level,4-4:50,STA111,SE - Grp B,,AYANLOWO AYANLOLA EMMANUEL
+Wednesday,Emerald,100 Level,7-7:50,STA111,IT - Grp B,,AGUNBIADE SAMSON ADEMOLA
+Wednesday,Emerald,100 Level,8-8:50,STA111,IT - Grp A,,AGUNBIADE SAMSON ADEMOLA
+Wednesday,B007,200 Level,2-2:50,MTH201,CS - Grp B,,OSINUGA IDOWU ADEMOLA
+Wednesday,D104,100 Level,7-7:50,STA111,SE - Grp D,,AYANLOWO AYANLOLA EMMANUEL
+Thursday,GEDS,200 Level,7-7:50,BU-GST215,Adventist Heritage,SE - Grp A & B,Idowu Modupe
+Thursday,GEDS,200 Level,10-10:50,BU-GST215,Adventist Heritage,CYB - All Groups,"Ayeni, Emmanuel"
+Thursday,GEDS,200 Level,4-4:50,BU-GST215,Adventist Heritage,SE - Grp C & D,"Ajila, Joseph Oluwaseun"
+Thursday,GEDS,200 Level,10-10:50,BU-GST221,Introd to Agriculture,CS - Grp A & B,Adeyinka Akintunde
+Thursday,GEDS,200 Level,4-4:50,ENT211,Entrepreneurship & Innovation,IT - Grp A & B,"Ajiboye, Oladele"
+Thursday,GEDS,200 Level,4-4:50,BU-GST215,Adventist Heritage,CS - Grp C & D,Nuhu Bitrus
+Thursday,GEDS,300 Level,7-7:50,BU-GST 317,Fundamentals of Christian Faith,SE - Grp A & B,"Ojieabu, Stanley"
+Thursday,GEDS,300 Level,10-10:50,BU-GST317,Fun of Christian Faith,IT - Grp A,"Oyinloye, Muyiwa"
+Thursday,GEDS,300 Level,4-4:50,BU-GST317,Fundamentals of Christian Faith,IT - Grp B,"Adeoti, Fatai"
+Thursday,BUCODEL Lab1,200 Level,11-11:50,COS201,Computer Programming I,SE-Grp B & DE,MGBEAHURUIKE Emmanuel
+Thursday,BUCODEL Lab1,300 Level,2-2:50,CSC309,Artificial Intelligent,CS-GrpC & D,NZENWATA Jerry
+Thursday,BUCODEL Lab1,300 Level,4-4:50,BU-SEN-303,Intro to Big Data Eng,"SE-Grp D,E",DARAMOLA Jumoke
+Thursday,BUCODEL Lab1,400 Level,7-7:50,CSC401,Algorithms & Complexity Analysis,SE-Grp A,MGBEAHURUIKE Emmanuel
+Thursday,BUCODEL Lab2,300 Level,11-11:50,CSC309/COSC423,Artificial Intelligent,"CS-Grp A & B, CIS,CS, CT-CarryOver",NZENWATA Jerry
+Thursday,BUCODEL Lab2,400 Level,9-9:50,BU-CSC427,Machine Learning and Innovations,CS-Grp A,AYANKOYA Folashade
+Thursday,BUCODEL Lab2,400 Level,2-2:50,BU-CSC427,Machine Learning and Innovations,CS-Grp B,AYANKOYA Folashade
+Thursday,BUCODEL Lab2,400 Level,4-4:50,BU-SEN417,HCI,SE-Grp B,IDOWU Emmanuella
+Thursday,BUCODEL Room1,300 Level,9-9:50,CSC301,Data Structure,SE-Grp B & C,OKESOLA Kikelomo
+Thursday,BUCODEL Room1,300 Level,2-2:50,CSC301,Data Structures,SE-Grp D & E,AKINOLA Solomon
+Thursday,BUCODEL Room1,300 Level,3-3:50,BU-CSC333,Database Systems,SE-Grp E,AWONIYI Amos
+Thursday,BUCODEL Room1,400 Level,11-11:50,BU-SEN417,HCI,SE-Grp B,IDOWU Emmanuella
+Thursday,BUCODEL Room2,300 Level,9-9:50,CSC301,Data Structures,SE-Grp D & E,AKINOLA Solomon
+Thursday,BUCODEL Room2,300 Level,2-2:50,ICT 305/COSC335,Data Comm System & Network,CS-Grp C&D,Famodimu Sefunmi
+Thursday,BUCODEL Room3,300 Level,11-11:50,BU-CSC333,Database System Design,SE-Grp C & D,ADELEKE Oludele
+Thursday,BUCODEL Room3,300 Level,3-3:50,BU-CSC333,Database System,SE-Grp C & D,ADELEKE Oludele
+Thursday,CIT,300 Level,8-8:50,BU-CSC-313,OOP Techniques,CS-Grp A,EZE Monday
+Thursday,CIT,300 Level,9-9:50,BU-CSC-313,OOP Techniques,CS-Grp B,EZE Monday
+Thursday,CIT,300 Level,11-11:50,CSC301,Data Structures,CS-GrpC & D,UDOSEN Alfred
+Thursday,CIT,400 Level,2-2:50,CSC401,Algorithm & Compl. Analysis,CS-Grp A,EBIESUWA Seun
+Thursday,CIT,400 Level,4-4:50,CSC401,Algor. & Compl. Analysis,CS-Grp A,EBIESUWA Seun
+Thursday,Cybersecurity Lab,200 Level,11-11:50,CYB213,CYB-Grp A,,Abdulrahman (Sycom)
+Thursday,Cybersecurity Lab,200 Level,2-2:50,CYB213,CYB-Grp B,,Abdulrahman (Sycom)
+Thursday,E102,200 Level,10-10:50,COS201,Computer Programming I,SE-Grp D,ADENIYI Joseph
+Thursday,E102,200 Level,2-2:50,COS201,Computer Programming I,SE-Grp E,ADENIYI Joseph
+Thursday,F104,100 Level,11-11:50,COS101/AMS103,Intro. to Comp Sci,"Micro,Nutri, Pub Adm",ADENIYI Tope
+Thursday,New Horizon Rm1,200 Level,2-2:50,IFT211,Digital Logic Design,SE-Grp D,FABIYI Oluwatosin
+Thursday,New Horizon Rm1,300 Level,4-4:50,SEN302,OO Analysis & Design,SE-Grp C,OKESOLA Kikelomo
+Thursday,New Horizon Rm2,200 Level,7-7:50,CSC203,Discrete Structure,CS-Grp C,AMUSA Afolarin
+Thursday,New Horizon Rm2,200 Level,9-9:50,CSC203,Discrete Structure,CS-Grp D,AMUSA Afolarin
+Thursday,New Horizon Rm2,200 Level,11-11:50,CSC203,Discrete Structure,CS-Grp D,AMUSA Afolarin
+Thursday,New Horizon Rm2,200 Level,2-2:50,CSC203,Discrete Structure,SE-Grp A,AMUSA Afolarin
+Thursday,New Horizon Rm2,400 Level,4-4:50,COSC427,Machine Learning with python,"CS, CIS-CarryOver",FAMODIMU Sefunmi
+Thursday,New Horizon Rm3,200 Level,9-9:50,IFT211,Digital Logic Design,SE-Grp C,DARAMOLA Jumoke
+Thursday,New Horizon Rm3,200 Level,2-2:50,COS201,Computer Programming I,CS-Grp C,UDOSEN Alfred
+Thursday,New Horizon Rm3,200 Level,4-4:50,COS201,Computer Programming I,IS & Basic Science,UDOSEN Alfred
+Thursday,New Horizon Rm3,300 Level,7-7:50,SENG303,Big Data Engineering,Carry Over,DARAMOLA Jumoke
+Thursday,New Horizon Rm3,300 Level,11-11:50,BU-SEN303,Intro to Bid Data Engineering,SE-Grp E,DARAMOLA Jumoke
+Thursday,New Horizon Rm4,200 Level,11-11:50,IFT211,Digital Logic Design,IT-Grp A,AJAEGBU Chigozie / ADELOWO Josua
+Thursday,New Horizon Rm4,200 Level,2-2:50,IFT211,Digital Logic Design,IT-Grp B,AJAEGBU Chigozie / ADELOWO Josua
+Thursday,New Horizon Rm4,300 Level,9-9:50,SEN201,Intro to Software Engineering,SE-Grp B,AWONIYI Amos
+Thursday,New Horizon Rm5,400 Level,9-9:50,COSC333,Database Design,"CS, CIS, CT- Carry Over",OLADIPO Sunday
+Thursday,New Horizon (ICT Center) Rm1,400 Level,7-7:50,ITGY405/IFT442,Mobile & Pervasive Computing,IT-Grp B,OYERINDE Emmanuel
+Thursday,New Horizon (ICT Center) Rm1,400 Level,9-9:50,BU-IFT405,Enterprise Architecture,IT-Grp A,AJAO Oluwatosin
+Thursday,New Horizon (ICT Center) Rm1,400 Level,11-11:50,BU-IFT405,Enterprise Architecture,IT-Grp B,AJAO Oluwatosin
+Thursday,New Horizon (ICT Center) Rm1,400 Level,2-2:50,BU-IFT405,Enterprise Architecture,IT-Grp C,AJAO Oluwatosin
+Thursday,New Horizon (ICT Center) Rm1,400 Level,4-4:50,ITGY405/IFT442,Mobile & Pervasive Computing,IT-Grp A,OYERINDE Emmanuel
+Thursday,New Horizon (ICT Center) Rm2,200 Level,8-8:50,CSC203,Discrete Structure,CS-Grp B,ADEGBENJO Aderonke
+Thursday,New Horizon (ICT Center) Rm2,200 Level,11-11:50,CSC203,Discrete Structure,CS-Grp A,ADEGBENJO Aderonke
+Thursday,New Horizon (ICT Center) Rm2,400 Level,2-2:50,INS401,Project Management,IT-Grp B,AKWARONWU Bright
+Thursday,New Horizon (ICT Center) Rm3,300 Level,7-7:50,ITGY321/IFT321,Mobile App Development,IT-Grp A,IDOWU Samuel
+Thursday,New Horizon (ICT Center) Rm3,300 Level,9-9:50,ITGY321/IFT321,Mobile App Development,IT-Grp B,IDOWU Samuel
+Thursday,New Horizon (ICT Center) Rm3,300 Level,11-11:50,ICT305,Data Communication,IT-Grp A,AJAEGBU Chigozie/ADEDIRAN Seyi
+Thursday,New Horizon (ICT Center) Rm3,300 Level,2-2:50,ICT305,Data Communication,IT-Grp B,AJAEGBU Chigozie/ADEDIRAN Seyi
+Thursday,A008,100 Level,7-7:50,MTH101,CS - Grp A,,KANU RICHMOND UCHENNA
+Thursday,A008,100 Level,11-11:50,STA111/BU-MTH113,"SE - Grp D, CYB & IS",,ALAMU-AWONIRAN
+Thursday,A008,100 Level,2-2:50,STA111,SE - Grp C,,KAYODE SUNDAY JACOB
+Thursday,F010/F011,100 Level,9-9:50,PHY107,CS - Grp D,,ADENIYI EMMANUEL OLUWADAMILARE
+Thursday,F010/F011,100 Level,10-10:50,PHY107,CS - Grp E,,ADENIYI EMMANUEL OLUWADAMILARE
+Thursday,F010/F011,100 Level,4-4:50,PHY107,SE - Grp A,,CHARLES ITUNU ADENIKA
+Thursday,F010/F011,100 Level,5-5:50,PHY107,CYB,,ADENIYI EMMANUEL OLUWADAMILARE
+Thursday,E001,100 Level,9-9:50,PHY101,SE - Grp D,,SEBE WISDOM OSAFOR
+Thursday,E001,100 Level,10-10:50,PHY101,SE - Grp E,,SEBE WISDOM OSAFOR
+Thursday,E001,100 Level,11-11:50,PHY107,SE - Grp C,,CHARLES ITUNU ADENIKA
+Thursday,E001,100 Level,4-4:50,PHY107,CS - Grp A,,OLATUNJI OLUWASEYI DAMILOLA
+Thursday,E001,100 Level,5-5:50,PHY107,CS - Grp B,,OLATUNJI OLUWASEYI DAMILOLA
+Thursday,B006,100 Level,9-9:50,MTH101,SE - Grp A,,UKA UCHENNA AWUCHA
+Thursday,B006,100 Level,11-11:50,CHM101,IT,,ADARAMOLA FEYISARA
+Thursday,B006,100 Level,2-2:50,MTH101,CS - Grp B,,UKA UCHENNA AWUCHA
+Thursday,SCLT,100 Level,9-9:50,STA111,CS - Grp C,,AYANLOWO AYANLOLA EMMANUEL
+Thursday,SCLT,100 Level,4-4:50,MTH201,SE - Grp E,,BAMISILE OLABODE OLUDARE
+Thursday,B007,100 Level,11-11:50,MTH101,CS - Grp D,,BAMISILE OLABODE OLUDARE
+Thursday,B007,100 Level,2-2:50,MTH101,SE - Grp D,,ALAMU-AWONIRAN
+Friday,GEDS,100 Level,7-7:50,BU-GST105,Use of Library & ICT,SE - All Groups,Allison Goodluck
+Friday,GEDS,100 Level,7-7:50,GST111,Communication in English,IT - All Groups,Abiola Kalejaiye
+Friday,GEDS,100 Level,10-10:50,BU-GST215,Adventist Heritage,CS - Grp A & B,"Ikhane, Harriet"
+Friday,GEDS,200 Level,10-10:50,BU-GST221,Introd to Agriculture,SE - Grp A & B,"Nwokocha, Amarachi"
+Friday,BUCODEL Lab1,300 Level,8-8:50,ITGY305/BU-IFT411,Web Design Aesthetics,IT,AKWARONWA Bright
+Friday,BUCODEL Lab1,300 Level,9-9:50,ITGY305/BU-IFT411,Web Design Aesthetics,IT,AKWARONWA Bright
+Friday,BUCODEL Lab1,300 Level,11-11:50,BU-CSC333,Database Systems Design,SE-Grp E,AWONIYI Amos
+Friday,BUCODEL Lab2,200 Level,7-7:50,COS201,Computer Programming I,SE-Grp E,ADENIYI Joseph
+Friday,BUCODEL Lab2,300 Level,9-9:50,BU-SEN301,OO Analysis & Design,SE-Grp E,ADENIYI Bamise
+Friday,BUCODEL Lab2,300 Level,11-11:50,BU-SEN301,OO Analysis & Design,SE-Grp D,ADENIYI Bamise
+Friday,F204,300 Level,9-9:50,COSC303,Operating System II,CS-Carry Over,AJAYI Bukola
+Friday,New Horizon Rm1,200 Level,8-8:50,COSC203,Operating System,CS-Main,ADEGBENJO Aderonke
+Friday,New Horizon Rm2,300 Level,8-8:50,COSC317,Computer Hardware,Main,ABEL Samuel
+Friday,New Horizon Rm2,300 Level,10-10:50,COSC327,Info Sys Analysis,Main,ABEL Samuel
+Friday,New Horizon Rm3,200 Level,7-7:50,CSC203,Discrete Structure,SE-Grp B,AMUSA Afolarin
+Friday,New Horizon Rm3,200 Level,9-9:50,CSC203,Discrete Structure,SE-Grp C,AMUSA Afolarin
+Friday,New Horizon Rm3,200 Level,11-11:50,COS201,Computer Programming I,CS-Grp D,UDOSEN Alfred
+Friday,New Horizon Rm4,200 Level,8-8:50,INS207,Intro to Info System,IS,OSUNDINA Mayowa
+Friday,New Horizon Rm4,400 Level,10-10:50,SENG400,Principles of Software Engineering,"CS, CIS, CT-CarryOver",OSUNDINA Mayowa
+Friday,New Horizon Rm5,100 Level,10-10:50,a,,,
+Friday,New Horizon Rm5,300 Level,7-7:50,BU-SEN303,Intro to Bid Data Engineering,SE-Direct Entry,DARAMOLA Jumoke
+Friday,New Horizon Rm5,400 Level,10-10:50,ITGY417,Computer Crime,IT,OYERINDE Emmanuel
+Friday,New Horizon Rm5,400 Level,11-11:50,ITGY417,Computer Crime,IT,OYERINDE Emmanuel
+Friday,New Horizon (ICT Center) Rm1,200 Level,9-9:50,IFT203,Intro to Web Tech,IT-Grp B,IDOWU Samuel
+Friday,New Horizon (ICT Center) Rm1,200 Level,11-11:50,IFT203,Intro to Web Tech,IT-Grp A,IDOWU Samuel
+Friday,New Horizon (ICT Center) Rm2,200 Level,9-9:50,IFT205,Intro to Info Tech,IT-Grp A,AJAO Oluwatosin
+Friday,New Horizon (ICT Center) Rm2,200 Level,11-11:50,IFT205,Intro to Info Tech,IT-Grp B,AJAO Oluwatosin
+Friday,A008,100 Level,7-7:50,MTH101,CYB & IS,,KAYODE SUNDAY JACOB
+Friday,A008,100 Level,9-9:50,MTH101,CS - Grp C,,BAMISILE OLABODE OLUDARE
+Friday,E001,100 Level,10-10:50,PHY107,IT,,ADENIYI EMMANUEL OLUWADAMILARE
+Friday,B006,100 Level,9-9:50,MTH201,CS - Grp C,,OSINUGA IDOWU ADEMOLA
+Friday,B006,100 Level,11-11:50,PHY101,CS - Grp E,,ADENIYI EMMANUEL OLUWADAMILARE
+Friday,D007,100 Level,11-11:50,PHY101,SE - Grp D,,SEBE WISDOM OSAFOR
+Friday,WRA,100 Level,11-11:50,PHY101,CS - Grp B,,KEHINDE DANIEL OLUSEGUN
+Friday,Emerald,100 Level,7-7:50,PHY101,CS - Grp D,,ADENIYI EMMANUEL OLUWADAMILARE
+Friday,Emerald,100 Level,11-11:50,STA111,CS - Grp A,,BAMISILE OLABODE OLUDARE
+Friday,B007,100 Level,9-9:50,STA111,CS - Grp D,,UKA UCHENNA AWUCHA
+Friday,B007,200 Level,11-11:50,MTH201,CS - Grp D,,OSINUGA IDOWU ADEMOLA
+Friday,B107,200 Level,9-9:50,MTH201,SE - Grp B,,ADELODUN JOSEPH FATOLA
