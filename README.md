@@ -5,7 +5,6 @@ The project contains **two versions** of the same application:
 | Version | Language | GUI | Folder |
 |---------|----------|-----|--------|
 | Java (main) | Java 8+ | Swing | `java/` |
-| Python | Python 3.8+ | Tkinter | `src/` |
 
 ## Features
 
